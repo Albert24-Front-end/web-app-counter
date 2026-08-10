@@ -28,6 +28,12 @@
         color: red;
         text-align: center;
     }
+
+    #inc {
+        background-color: mediumturquoise;
+        color: white;
+        font-weight: bold;
+    }
 </style>
 
 <script>
